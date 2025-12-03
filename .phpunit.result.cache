@@ -1,0 +1,1 @@
+{"version":1,"defects":[],"times":{"App\\Tests\\SessionManagerTest::testStartBeginsSession":0.01,"App\\Tests\\SessionManagerTest::testSetAndGet":0,"App\\Tests\\SessionManagerTest::testGetWithDefaultValue":0.001,"App\\Tests\\SessionManagerTest::testHasKey":0.001,"App\\Tests\\SessionManagerTest::testDestroyClearsEverything":0.001}}
